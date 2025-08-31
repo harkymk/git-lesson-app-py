@@ -1,7 +1,7 @@
 VERSION = 1
 
 def greet():
-    return "Hello"
+    return "HelloHello"
 
 def bye():
     return "See you"
