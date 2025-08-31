@@ -4,7 +4,7 @@ def greet():
     return "にーはお"
 
 def bye():
-    return "See you soon"
+    return "またね"
 
 if __name__ == "__main__":
     print(greet())
