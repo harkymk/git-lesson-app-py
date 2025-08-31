@@ -1,7 +1,7 @@
 VERSION = 1
 
 def greet():
-    return "こんにちは"
+    return "ボンジュール"
 
 def bye():
     return "See you soon"
